@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Next-Stage-Inc/narshamcp",
-  "version": "0.13.7",
+  "version": "0.14.7",
   "description": "Unreal Engine MCP server: C++ PDB symbols, Blueprint and .uasset analysis, build-error fixes",
   "websiteUrl": "https://narshaadk.ai/",
   "repository": {
